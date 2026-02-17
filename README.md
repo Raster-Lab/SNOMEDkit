@@ -203,8 +203,8 @@ SNOMEDkit/
 
 | Platform  | Swift | Java |
 |-----------|:-----:|:----:|
-| macOS 13+ | ✅    | ✅   |
-| iOS 16+   | ✅    | —    |
+| macOS 14+ | ✅    | ✅   |
+| iOS 17+   | ✅    | —    |
 | visionOS 1+ | ✅  | —    |
 | Linux     | ✅    | ✅   |
 | Windows   | —     | ✅   |
